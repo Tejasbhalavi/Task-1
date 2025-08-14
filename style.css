@@ -1,0 +1,290 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "IBM Plex Mono", monospace !important;
+}
+
+#nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar {
+  background-color: #90d5ff;
+  padding: 0 !important;
+}
+
+.navbar-brand {
+  height: 65px;
+  font-size: 30px !important;
+  color: white !important;
+  padding: 10px 85px !important;
+  text-align: center !important;
+}
+
+.navbar-nav li {
+  padding: 0 10px !important;
+}
+
+.navbar-nav li a {
+  color: white !important;
+  font-size: 20px !important;
+
+  text-align: center;
+}
+.navbar-nav li a:hover {
+  color: #000 !important;
+  transition: 0.1s ease-in-out !important;
+}
+
+/* .navbar-toggler-icon{
+  color: white !important;
+  outline: none !important;
+} */
+
+.fa-bars {
+  color: white !important;
+  font-size: 30px !important;
+}
+
+.navbar-toggler {
+  border: none !important;
+}
+.navbar-toggler:focus {
+  box-shadow: none !important;
+}
+
+.container-fluid {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.carousel-item img {
+  width: 50%;
+  height: 70vh;
+  object-fit: cover;
+}
+.carousel-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-caption h5 {
+  font-size: 2rem;
+  color: #000 !important;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  color: #000 !important;
+}
+
+#Services {
+  padding-top:2rem ;
+  text-align: center;
+  background-color: #f8f9fa;
+  gap: 20px;
+}
+.Services {
+  background-color: #f8f9fa;
+  padding: 50px 0;
+
+  text-align: center;
+}
+.col-md-4 {
+  margin-bottom: 50px;
+}
+.text-center {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+  /* background-color: #90d5ff; */
+}
+.Services-img {
+  width: 100px;
+  height: 100px;
+  margin: 0 50px;
+}
+.Services h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.col-md-4 h3 {
+  font-size: 1.5rem;
+  margin: 20px 0;
+  color: #333;
+}
+
+.col-md-4 p {
+  font-size: 1rem;
+  margin: 0 30px;
+  text-align: center;
+  line-height: 1.5;
+  color: #333;
+}
+.col-md-4 a {
+  margin-top: 20px;
+  padding: 10px 20px;
+
+  /* color: #fff;
+  border-radius: 5px;
+  text-decoration: none; */
+}
+.Aboutus-section {
+  background-color: #f8f9fa;
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.aboutus {
+  padding: 50px 30px;
+  text-align: center;
+  background-color: #90d5ff;
+  border-radius: 30px;
+}
+.aboutus h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.col-md-6 p {
+  font-size: 1.4rem;
+  margin: 20px;
+  text-align: center;
+  line-height: 1.6;
+  color: #fff;
+}
+.aboutus img {
+  width: 100%;
+  height: auto;
+  max-width: 600px;
+  margin: 20px auto;
+  display: block;
+  border: 2px solid #fff;
+  border-radius: 10px;
+}
+
+.Conactus_section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+h3 {
+  text-align: center;
+  font-size: 2.5rem;
+
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.Conactus_form {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center; 
+  margin-top: 5px;
+  gap: 0.8rem;
+  padding: 2rem;
+  width: 50%;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  border-radius: 15px;
+}
+
+.Conactus_form label {
+  font-size: 1.5rem;
+  color: #90d5ff;
+  font-family: "IBM Plex Mono", monospace !important;
+  font-weight: bold;
+}
+
+.Conactus_form input {
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  font-family: "IBM Plex Mono", monospace !important;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+.Conactus_form textarea {
+  width: 100%;
+  font-family: "IBM Plex Mono", monospace !important;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+.Conactus_form button {
+  background-color: #90d5ff;
+  color: white;
+  font-size: 1.2rem;
+  font-family: "Montserrat", sans-serif;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.Conactus_form button:hover {
+  color: #90d5ff;
+  background: #f0eeee;
+  border: 1px solid #90d5ff;
+}
+.Conactus_form button:focus {
+  outline: none;
+  box-shadow: 0 0 5px #90d5ff;
+}
+
+/* FAQ Section  */
+
+
+.img-fqa{
+  width: 100%;
+  height: auto;
+  max-width: 800px;
+  margin: 20px auto;
+  display: block;
+  
+}
+
+#footer {
+  background-color: #90d5ff;
+  color: white;
+  padding: 20px 0;
+
+  text-align: center;
+}
+.footer_container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: "IBM Plex Mono", monospace !important;
+
+}
